@@ -1,0 +1,143 @@
+about|prep|درباره‌ی؛ حدودِ|
+after|prep|بعد از|
+all|det|همه|
+also|adv|همچنین|
+alternative|n|جایگزین|
+amplify|v|بزرگ کردن، تقویت کردن|
+antisymmetric|adj|پادمتقارن|
+any|det|هر، هیچ|
+augmented|adj|افزوده|
+autocorrelation|n|خودهمبستگی|
+autocovariance|n|خودکوواریانس|
+autoregressive|adj|خودبازگشتی|
+badly|adv|بد، به‌شدت|
+basis|n|پایه، اساس|
+because|conj|چون، زیرا|
+before|prep|قبل از|
+between|prep|بین|
+can|v|می‌تواند|
+cdf|abbr|تابع توزیع تجمعی|
+central|adj|مرکزی|
+contribution|n|سهم، مشارکت|
+control|v|کنترل کردن|
+cov|abbr|کوواریانس|
+daf|abbr|ضریب بزرگ‌نمایی دینامیکی|
+definite|adj|معین|
+det|abbr|دترمینان|
+detect|v|تشخیص دادن|
+determination|n|تعیین|
+dof|abbr|درجه‌ی آزادی|
+duhamel|n|دوهامل (انتگرال)|
+each|det|هر|
+elimination|n|حذف|
+environmental|adj|محیطی|
+every|det|هر|
+except|prep|به جز|
+exogenous|adj|خارجی (ورودی بیرونی)|
+expect|v|انتظار داشتن|
+fem|abbr|روش اجزای محدود|
+fft|abbr|تبدیل فوریه‌ی سریع|
+forward|adv|رو به جلو|
+gain|n|بهره|
+gauss|n|گاوس|
+genuinely|adv|واقعاً|
+gpa|abbr|گیگاپاسکال|
+history|n|تاریخچه|
+how|adv|چطور|
+idealisation|n|ایده‌آل‌سازی|
+impulse|n|ضربه|
+infinite|adj|بی‌نهایت|
+infinitely|adv|بی‌نهایت|
+into|prep|به درونِ|
+kpa|abbr|کیلوپاسکال|
+laplace|n|لاپلاس|
+less|adj|کمتر|
+lifetime|n|طول عمر|
+many|det|زیاد، بسیاری|
+mechanism|n|مکانیزم (سازه‌ی ناپایدار)|
+meta|adj|فرا، متا|
+mirror|v|قرینه کردن|
+more|adj|بیشتر|
+most|adj|بیشترین|
+must|v|باید|
+narx|abbr|مدل خودبازگشتی غیرخطی با ورودی خارجی|
+negligible|adj|ناچیز|
+non-exceedance|n|عدم تجاوز|
+none|pron|هیچ‌کدام|
+not|adv|نه، نیست|
+once|adv|یک بار|
+one-sided|adj|یک‌طرفه|
+only|adv|فقط|
+operation|n|عملیات|
+other|adj|دیگر|
+over|prep|روی؛ در طولِ؛ بیش از|
+overdamped|adj|فرامیرا|
+overfitting|n|بیش‌برازش|
+past|adj|گذشته|
+pdf|abbr|تابع چگالی احتمال|
+per|prep|در هر|
+percentile|n|صدک|
+pinned|adj|مفصلی|
+present|adj|حاضر، فعلی|
+quantile|n|چندک|
+quantity|n|کمیت|
+rank|n|رتبه (ماتریس)|
+rectangle|n|مستطیل|
+same|adj|یکسان، همان|
+sdof|abbr|سیستم یک درجه آزادی|
+semi-definite|adj|نیمه‌معین|
+sense|n|معنی، منطق|
+should|v|باید|
+significant|adj|شاخص؛ مهم|
+some|det|بعضی|
+sparse|adj|تُنُک|
+std|abbr|انحراف معیار|
+steady-state|adj|حالت ماندگار|
+strict|adj|اکید، سخت‌گیرانه|
+substitution|n|جای‌گذاری|
+such|det|چنین|
+surrogate|n|جانشین|
+target|n|هدف|
+than|conj|از (در مقایسه)|
+that|pron|که؛ آن|
+the|det|(حرف تعریف)|
+their|det|ـشان|
+then|adv|سپس، آنگاه|
+there|adv|آنجا|
+they|pron|آنها|
+third|n|یک‌سوم؛ سوم|
+three|num|سه|
+time-domain|adj|حوزه‌ی زمان|
+train|v|آموزش دادن|
+trend|n|روند|
+two|num|دو|
+unconservative|adj|دست پایین، ناامن|
+under|prep|زیرِ|
+underdamped|adj|کم‌میرا|
+upper|adj|بالایی|
+upwards|adv|به سمت بالا|
+use|v|استفاده کردن|
+useful|adj|مفید|
+validation|n|اعتبارسنجی|
+what|pron|چه، چه چیزی|
+whatever|pron|هر چه|
+when|adv|وقتی، کی|
+which|pron|کدام؛ که|
+why|adv|چرا|
+with|prep|با|
+worst|adj|بدترین|
+would|v|(فعل کمکی شرطی)|
+you|pron|تو، شما|
+and|conj|و|
+are|v|هستند|
+for|prep|برای|
+from|prep|از|
+has|v|دارد|
+its|det|ـش، مال آن|
+just|adv|فقط|
+not|adv|نه|
+out|adv|بیرون|
+does|v|انجام می‌دهد (کمکی)|
+being|v|بودن|
+but|conj|ولی|
+used|v|استفاده‌شده|

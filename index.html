@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OFF585 Mathematics</title>
+<meta name="description" content="OFF585 flashcards, practice and exam simulation with Persian translation">
+<meta name="theme-color" content="#1F5FBF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="OFF585">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="lib/katex/katex.min.css">
+<style>
+@font-face{font-family:"Vazirmatn";src:url(lib/fonts/Vazirmatn-Regular.woff2) format("woff2");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Vazirmatn";src:url(lib/fonts/Vazirmatn-Bold.woff2) format("woff2");font-weight:600 800;font-display:swap}
+:root{--bg:#F3F7FD;--surface:#FFFFFF;--sunk:#E7F0FB;--ink:#0B1F3A;--muted:#4D6385;--line:#D2E0F3;--sea:#1F5FBF;--good:#1F7A4D;--warn:#9A6400;--bad:#B42318;
+  --f-display:system-ui,-apple-system,"Segoe UI",sans-serif;--f-body:system-ui,-apple-system,"Segoe UI",sans-serif;--f-mono:ui-monospace,Menlo,monospace;--f-fa:"Vazirmatn","Geeza Pro",Tahoma,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#08111F;--surface:#0E1B2E;--sunk:#14263F;--ink:#E4EDF9;--muted:#9DB1CE;--line:#22385A;--sea:#7FB4FF;--good:#5CC891;--warn:#E9B44C;--bad:#FF8A80;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#08111F;--surface:#0E1B2E;--sunk:#14263F;--ink:#E4EDF9;--muted:#9DB1CE;--line:#22385A;--sea:#7FB4FF;--good:#5CC891;--warn:#E9B44C;--bad:#FF8A80;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--f-body)}
+body{padding:env(safe-area-inset-top) max(12px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(12px,env(safe-area-inset-left));min-height:100vh;-webkit-text-size-adjust:100%}
+.offline{position:fixed;bottom:calc(8px + env(safe-area-inset-bottom));right:12px;background:var(--ink);color:var(--bg);font-size:11px;padding:3px 10px;border-radius:999px;opacity:.75;z-index:5}
+.theme{position:fixed;bottom:calc(8px + env(safe-area-inset-bottom));left:12px;z-index:5;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;width:34px;height:34px;font-size:15px}
+</style>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<button class="theme" id="theme" type="button" aria-label="Light / dark mode">◐</button>
+<div id="fcx"></div>
+<div class="offline" id="off" hidden>offline · آفلاین</div>
+<script src="lib/katex/katex.min.js"></script>
+<script src="lib/fsrs.umd.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+(function(){var k='off585-theme',r=document.documentElement;try{var t=localStorage.getItem(k);if(t)r.dataset.theme=t;}catch(e){}
+document.getElementById('theme').onclick=function(){var dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=dark?'light':'dark';try{localStorage.setItem(k,r.dataset.theme);}catch(e){}};})();
+if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){});});}
+function net(){document.getElementById('off').hidden=navigator.onLine;}addEventListener('online',net);addEventListener('offline',net);net();
+</script>
+</body>
+</html>
